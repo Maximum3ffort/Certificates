@@ -1,0 +1,69 @@
+\documentclass[9pt]{extarticle}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[a4paper,left=1.6cm,right=1.6cm,top=1.3cm,bottom=1.2cm]{geometry}
+\usepackage{xcolor}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\definecolor{headblue}{RGB}{20,90,160}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\titleformat{\section}{\color{headblue}\normalsize\bfseries}{}{0pt}{}[{\color{headblue}\titlerule}]
+\titlespacing*{\section}{0pt}{1.3ex}{0.4ex}
+\setlist[itemize]{leftmargin=1.2em,itemsep=0pt,topsep=1pt,parsep=0pt}
+\newcommand{\entry}[2]{\textbf{#1}\hfill\textit{#2}\\}
+\begin{document}
+\begin{center}
+{\fontsize{12}{14}\selectfont\bfseries Soumava Das}\\[3pt]
+\textbf{Applied AI Engineer | Python Backend \& Generative AI}\\[3pt]
+Bangalore, India \enspace$|$\enspace \href{mailto:soumava2000@gmail.com}{soumava2000@gmail.com} \enspace$|$\enspace \href{https://linkedin.com/in/soumava-das-922b88172/}{LinkedIn} \enspace$|$\enspace \href{https://github.com/Maximum3ffort}{GitHub}
+\end{center}
+
+\section*{Professional Summary}
+Applied AI and Python engineer experienced in building enterprise AI applications and data workflows. Led a 5-member team delivering an award-winning AI quality and insights platform, and personally developed Python pipelines integrating Genesys Cloud, Azure OpenAI Whisper and LLM-based quality evaluation; also designed and guided AI-assisted implementation of a LangGraph text-to-SQL chatbot and AI-powered analytics dashboard. Skilled in Python, FastAPI, Azure OpenAI, prompt and rubric engineering, SQL and Azure data services. M.Tech graduate and Gold Medalist from Jadavpur University.
+
+\section*{Technical Skills}
+\textbf{Programming:} Python, SQL, JavaScript\\
+\textbf{AI / GenAI:} Azure OpenAI (GPT-5.2, Whisper), OpenAI API, LangGraph, Prompt Engineering, LLM Evaluation\\
+\textbf{Computer Vision:} OpenCV, ArUco Markers, Contour Analysis, YOLO, PyTorch\\
+\textbf{Backend / Data:} FastAPI, REST APIs, Azure SQL, SQL Server, Data Pipelines\\
+\textbf{Cloud / Tools:} Azure Blob Storage, Azure Functions, Azure DevOps, Git\\
+\textbf{AI-assisted Development:} GitHub Copilot, Cursor, Claude Code
+
+\section*{Professional Experience}
+\entry{Tata Consultancy Services (TCS)}{Jan 2025 -- Present}
+\textit{System Engineer | Applied AI / Python Engineering}\\
+\textbf{\textit{Project: AI -- Quality and Insights Platform}}
+\begin{itemize}
+\item Led a 5-member team (React frontend, Node.js server and Python backend) and served as the primary point of contact for the QA team and project manager, translating requirements into tasks and coordinating delivery.
+\item Developed Python workflows integrating Genesys Cloud APIs to retrieve conversation data and organise audio/chat files in Azure Blob Storage, handling pagination and API failures.
+\item Integrated Azure OpenAI Whisper for automated transcription of approximately 1500--2000 conversations per day; implemented chunking for large audio files and stored transcript outputs for downstream processing.
+\item Built an LLM-based quality evaluation pipeline using Azure OpenAI GPT-5.2 via an enterprise LLM gateway; designed and iteratively refined prompts and scoring rubrics for 30 evaluation questions, with parallel processing, response parsing and Azure SQL persistence.
+\item Developed conversation-to-ticket matching using interaction metadata, transcript and ticket content, and LLM-assisted matching, increasing conversation linkage from approximately 10\% to 95\% in the project workflow.
+\item Designed the request flow for a LangGraph text-to-SQL chatbot across QA, Knowledge Management and Incident Management domains, including predefined queries, dynamic SQL generation, validation, revision attempts and conversational context; guided its AI-assisted implementation.
+\item Owned the design and guided AI-assisted implementation of much of an AI-powered analytics dashboard, including FastAPI data services, React visualisations, LIDA-based chart generation and AI-generated insights for selected chart data points.
+\end{itemize}
+
+\section*{Achievements \& Recognitions}
+\begin{itemize}
+\item \textbf{TCS Blitz Award:} The AI -- Quality and Insights Platform received the TCS Blitz Award (2026), an internal recognition for high-impact delivery, after being showcased at the \href{https://github.com/Maximum3ffort/certificates/blob/main/TCS/TCS_Engineering_Excellence_Expo_2025.png}{\textcolor{headblue}{TCS Engineering Excellence Expo 2025}} (Sep 2025).
+\item \textbf{TCS AI Fridays Hackathon:} Placed in the top 4 out of 30 teams. \hfill \textit{Jul 2026}
+\end{itemize}
+
+\section*{Research Experience}
+\entry{M.Tech Thesis -- Object Dimension Detection using OpenCV}{Jadavpur University | 2022--2024}
+Conducted thesis research and implemented an image-processing approach for object dimension estimation using edge detection, contour analysis and pixel-to-centimetre calibration. Used a 5\,cm ArUco marker as a known-size reference to compute the pixel-to-centimetre ratio, and measured object width and height from still images and a real-time webcam feed. Built with Python and OpenCV (\href{https://github.com/Maximum3ffort/Detecting_Object_Dimension_using_ArUco}{\textcolor{headblue}{GitHub}}).
+
+\section*{Additional Experience \& Projects}
+\entry{Software Developer -- Aloha Technology}{Feb 2022 -- Apr 2022}
+Worked on responsive web pages and frontend-to-database integration using HTML, CSS, .NET, MS SQL, React and Node.js.\\
+\entry{CNN / YOLO-based Object Detection}{Computer Vision Project | 2023}
+Implemented YOLOv1 from scratch in PyTorch, including the custom architecture, loss function, IoU, non-max suppression and mAP@0.5 evaluation, for 20-class object detection on Pascal VOC-format data. Tools: Python, OpenCV and PyTorch.
+
+\section*{Education}
+\textbf{Jadavpur University} -- M.Tech, Multimedia Development \hfill \textit{Sep 2022 -- Jun 2024}\\
+CGPA: 8.09 \textbf{(Gold Medalist)} \quad $|$ \quad GATE Qualified (2024)\\[6pt]
+\textbf{B. P. Poddar Institute of Management and Technology} -- B.Tech, Information Technology \hfill \textit{Aug 2018 -- Jun 2022}\\
+CGPA: 8.38
+\end{document}
